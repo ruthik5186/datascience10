@@ -1,0 +1,5 @@
+Q1. After extracting and cleaning the records, how many records are available for analysis?
+Q2. How many reviews belong to each hotel?
+Q3. What is the average review rating?
+Q4. Which hotel has the highest average rating?
+Q5. Create a bar chart comparing the average rating of each hotel. Which hotel has the highest rating?
